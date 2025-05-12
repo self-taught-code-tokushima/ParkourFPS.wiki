@@ -1,0 +1,26 @@
+⚠️ どれも Unity 6 の Input System にはデフォルトでは対応していないので導入にはひと手間いります
+
+- [Simple FPS Controller v1.4 | Input Management | Unity Asset Store](https://assetstore.unity.com/packages/tools/input-management/simple-fps-controller-v1-4-173881)
+  - Jump
+  - Sprint
+  - Wall Run
+  - Grappling Hook
+- [Character Controller SUPER | Game Toolkits | Unity Asset Store](https://assetstore.unity.com/packages/tools/game-toolkits/character-controller-super-135316)
+  - Jump
+  - Sprint
+  - Crouch
+  - Sliding
+  - ちょっとその他の機能多めなので避けた方がいいかも
+- [Mini First Person Controller | Input Management | Unity Asset Store](https://assetstore.unity.com/packages/tools/input-management/mini-first-person-controller-174710)
+  - Jump
+  - Sprint
+  - Crouch
+- [Easy Peasy First Person Controller | Physics | Unity Asset Store](https://assetstore.unity.com/packages/tools/physics/easy-peasy-first-person-controller-317073)
+  - Jump
+  - Sprint
+  - Crouch
+  - Sliding
+- https://github.com/agroth01/Unity-Rigidbody-FPS-Controller
+  - Jump
+  - Sprint
+  - Crouch
