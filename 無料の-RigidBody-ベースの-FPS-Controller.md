@@ -16,6 +16,7 @@
   - Sprint
   - Crouch
 - [Easy Peasy First Person Controller | Physics | Unity Asset Store](https://assetstore.unity.com/packages/tools/physics/easy-peasy-first-person-controller-317073)
+  - ⚠️ 中見たら RigidBody じゃなかった
   - Jump
   - Sprint
   - Crouch
